@@ -21,6 +21,7 @@ Já no canto inferior direito temos uma barra verde que indica a disposição do
 
 
 ## Dormir
+Dormir é uma das principais atitudes que alguém buscando a sua saúde física e mental deve buscar melhorar, uma noite de sono de qualidade e completa é a diferença entre uma gama de problemas de saúde sérios e uma saúde de ferro. O jogador pode optar por dormir entre 1 hora e 10 horas, sendo que na parte inferior do controle deslizante é indicado quantas horas o personagem planeja dormir e por cima o horário previsto para se acordar.
 ![Captura de Tela (31)](https://user-images.githubusercontent.com/39923113/191878691-95885c23-0fc3-45fd-929c-6c482dbca5c2.png)
 
 ## Cozinha
