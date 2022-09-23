@@ -19,3 +19,6 @@ Apresenta as instituições responsáveis pelo fomento do jogo e os responsávei
 
 ## ‘SAIR’ 
 Fecha a aplicação.
+
+<br />
+Ao iniciar um novo jogo você é levado para a [[Montagem de personagem]]
