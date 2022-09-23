@@ -7,8 +7,16 @@ O relógio, que fica na parte superior da tela, é responsável pela passagem de
 ![Relógio](https://user-images.githubusercontent.com/39923113/191879604-bddbd5ba-47c0-4ea5-baee-df71d58c6218.png)
 
 
-## Indicadores
-Peso, índice de massa corporal, frequência cardíaca de descanso, glicose sanguínea e disposição.
+## Indicadores de saúde
+Os indicadores de saúde tem a função de comunicar ao jogador como está a saúde física do personagem, e com isso é possível saber quais áreas precisam de mais atenção na jornada de busca de mais vitalidade.
+No canto inferior esquerdo temos:
+- Peso: indica a massa em quilogramas do personagem
+- (IMC) Índice de Massa Corporal: é um indicador da Organização Mundial da Saúde que relaciona o peso e altura de uma pessoa buscando apontar qual o peso ideal que cara um deve ter. Sendo que um valor entre 18,5 e 24,9 é o considerado saudável, valores acima de 25 apontam diversos graus de obesidade e valores abaixo de 18,4 apontam diversos níveis de subnutrição.
+- (FDC) Frequência cardíaca de descanso: é uma medição dos batimentos cardíacos de uma pessoa totalmente em repouso, é um sinalizador da eficiência cardíaca e capacidade do sistema cardiovascular. Em geral, valores saudáveis se encontram na faixa de 60bpm - 100bpm, sendo que atletas e pessoas que praticam atividade física regularmente se encontram na parte mais baixa desse alcance (<60bpm). Um FDC > 100bpm indica sérios problemas de saúde e deve ser tratado com um médico, além disso, não atletas com um FDC próximo de 60bpm também podem estar com problemas de saúde e devem buscar acompanhamento.
+- Glicose sanguínea: é um marcador da quantidade de glicose presente no sangue naquele momento, esse valor é diretamente influenciado pela alimentação. Imediatamente apos a ingestão de alimentos esse valor irá subir, e com o jejum ele irá diminuir. O melhor momento para se analisar esse valor é em jejum, sendo que valores acima de 100mg/DL indicam uma alteração negativa, e valores acima de 126mg/DL já é um indicador de obesidade. 
+
+Já no canto inferior direito temos uma barra verde que indica a disposição do personagem, quando o personagem se alimenta ou dorme, ele ganha energia, e ao se exercitar, estudar e com a passagem do tempo ele vai perdendo energia. O quanto se perde ou ganha com cada ação é diretamente influenciado pela dieta, aptidão física e saúde corporal no geral.
+
 ![indicadores](https://user-images.githubusercontent.com/39923113/191879606-a05408b9-2b9e-4999-a659-63b5aab490ee.png)
 
 
