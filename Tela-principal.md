@@ -25,10 +25,10 @@ Dormir é uma das principais atitudes que alguém buscando a sua saúde física 
 ![Captura de Tela (31)](https://user-images.githubusercontent.com/39923113/191878691-95885c23-0fc3-45fd-929c-6c482dbca5c2.png)
 
 ## Cozinha
-Informações de macronutrientes e calorias líquidas do dia.
+A cozinha é o menu mais completo do jogo, sendo praticamente um outro jogo dentro do jogo principal. Nela se tem informações de calorias líquidas ingeridas no dia (diferença entre total consumido e total gasto), gráfico de macronutrientes do dia e tabela de opções de alimentos com os macronutrientes e quilo calorias por 100g de alimento.
 ![Captura de Tela (28)](https://user-images.githubusercontent.com/39923113/191878703-b4aaa15e-9d10-4351-bfcf-53707031ed16.png)
 
-Montar pratos
+Ao selecionar algum alimento da tabela de opções, o usuário pode iniciar a montagem do prato ao escolher a quantidade de alimento que quer ingerir. Ao ir escolhendo alimentos, a tabela de macronutrientes do prato vai se atualizando, com quantas calorias aquela refeição terá. E ao comer, os nutrientes e calorias serão adicionados a quantidade diária do personagem.
 ![Captura de Tela (29)](https://user-images.githubusercontent.com/39923113/191878778-a7e86b02-5ae9-4692-a6ca-a07efe6900cf.png)
 
 ## Computador
