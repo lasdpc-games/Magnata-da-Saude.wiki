@@ -32,7 +32,7 @@ Montar pratos
 ![Captura de Tela (29)](https://user-images.githubusercontent.com/39923113/191878778-a7e86b02-5ae9-4692-a6ca-a07efe6900cf.png)
 
 ## Computador
-Estudar, passa o tempo e aleatoriamente ganha ou remove energia
+O computador é apenas uma forma de se passar o tempo e aleatoriamente ganhar ou perder energia. Ao clicar em estudar o personagem irá realizar suas atividades, algumas horas e passarão e ele aleatoriamente poderá ganhar ou perder energia.
 ![Captura de Tela (25)](https://user-images.githubusercontent.com/39923113/191878816-6dd21f15-1506-4df6-a838-b382a12e89cf.png)
 ![Captura de Tela (26)](https://user-images.githubusercontent.com/39923113/191878827-5b21bdf8-81fa-4e53-8b9f-3d5fea7231c4.png)
 
