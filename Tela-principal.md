@@ -33,7 +33,7 @@ Estudar, passa o tempo e aleatoriamente ganha ou remove energia
 ## Hidratação
 ![hidratação](https://user-images.githubusercontent.com/39923113/191879614-df9ee48d-3b36-4d31-b4ec-4485393552b9.png)
 
-
+## Pause
 
 
 
