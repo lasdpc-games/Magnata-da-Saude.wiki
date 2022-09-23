@@ -1,9 +1,10 @@
+A tela principal de jogo é a principal visão do usuário, é aqui que o jogo realmente acontece, então é importante estar familiarizado com onde estão as informações e como influenciá-las.
 ![Captura de Tela (24)](https://user-images.githubusercontent.com/39923113/191878682-2728f594-ae76-43a6-9d05-cea303b0be43.png)
 
 
 ## Relógio
-Dia, mês, ano, hora, minuto e controle de tempo e pause.
-![relogio](https://user-images.githubusercontent.com/39923113/191879604-bddbd5ba-47c0-4ea5-baee-df71d58c6218.png)
+O relógio, que fica na parte superior da tela, é responsável pela passagem de tempo no jogo. No canto superior esquerdo temos o marcador temporal, que apresenta o dia, mês, ano, hora, minuto dentro do jogo, com ele é possível controlar os horários de dormir, ir para a escola, se alimentar etc. E no canto superior direito temos e controle de tempo, usando ele é possível acelerar, desacelerar ou parar o tempo, seu bom uso é vital para se conseguir jogar eficientemente. Além disso, tem-se o botão de pause junto aos controles de tempo, o qual te permite voltar ao menu principal ou fechar o jogo.
+![Relógio](https://user-images.githubusercontent.com/39923113/191879604-bddbd5ba-47c0-4ea5-baee-df71d58c6218.png)
 
 
 ## Indicadores
