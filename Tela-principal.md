@@ -46,7 +46,9 @@ A hidratação do personagem é autoexplicativa, mantê-la em uma quantidade sau
 ![hidratação](https://user-images.githubusercontent.com/39923113/191879614-df9ee48d-3b36-4d31-b4ec-4485393552b9.png)
 
 ## Pause
+A tela de pausar o jogo permite que o usuário volte ao menu ou feche o jogo, lembrando que a cada segundo o progresso é salvo.
 
+![Captura de Tela (34)](https://user-images.githubusercontent.com/39923113/191984359-629e6410-9ca8-4a9c-bad8-4016b2b41db9.png)
 
 
 
