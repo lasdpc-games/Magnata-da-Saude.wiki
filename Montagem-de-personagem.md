@@ -1,5 +1,3 @@
-# Montagem de personagem
-
 Ao iniciar um novo jogo, a primeira tela é a de montagem de personagem. 
 
 ![Captura de Tela (17)](https://user-images.githubusercontent.com/39923113/191876799-0b312523-beb3-489b-9e63-558d853d041f.png)
