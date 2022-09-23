@@ -37,10 +37,12 @@ O computador é apenas uma forma de se passar o tempo e aleatoriamente ganhar ou
 ![Captura de Tela (26)](https://user-images.githubusercontent.com/39923113/191878827-5b21bdf8-81fa-4e53-8b9f-3d5fea7231c4.png)
 
 ## Academia
+A academia é o local onde o personagem pode se exercitar e melhorar a sua aptidão física, ao praticar exercicios o tempo passa, são consumidas calorias e é perdida energia, todavia a qualidade do sono é melhorada, a FCD diminui e no geral a saúde do personagem melhora. Portanto, é vital a realização de atividades físicas regular diversas vezes por semana.
 ![Captura de Tela (32)](https://user-images.githubusercontent.com/39923113/191878905-9e3a1fb2-7e07-4341-b7f3-8b4ccac7a50b.png)
 ![Captura de Tela (33)](https://user-images.githubusercontent.com/39923113/191878914-d03650c2-4a55-463f-8b99-d94ead9d043e.png)
 
 ## Hidratação
+A hidratação do personagem é autoexplicativa, mantê-la em uma quantidade saudável ajuda na alimentação, em dormir, na prática de atividade físicas, na glicose sanguínea, na frequência cardíaca, no peso, ou seja, uma pessoa hidratada é uma pessoa saudável, portanto é extremamente importante manter esse indicador alto.
 ![hidratação](https://user-images.githubusercontent.com/39923113/191879614-df9ee48d-3b36-4d31-b4ec-4485393552b9.png)
 
 ## Pause
