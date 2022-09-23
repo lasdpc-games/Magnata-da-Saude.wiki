@@ -1,5 +1,5 @@
 ## Bem vindo ao manual do usuário do **Magnata da Saúde**
 
-![unnamed](https://user-images.githubusercontent.com/39923113/191876040-c0aea37d-1af2-4127-ad66-38b623f95b77.png)
+![Desenho 1](https://user-images.githubusercontent.com/39923113/192006498-67f14389-814f-4b05-9656-2a49a02501de.png)
 
 Para conhecer o jogo acesse [[Menu principal]]
