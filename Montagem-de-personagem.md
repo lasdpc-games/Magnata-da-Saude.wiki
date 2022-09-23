@@ -13,4 +13,4 @@ E por fim escolha uma **‘DIFICULDADE’** pelo menu suspenso. A dificuldade é
 
 ![Captura de Tela (18)](https://user-images.githubusercontent.com/39923113/191876805-da11516d-a98d-458c-97b2-7527fde968c7.png)
 
-Ao pressionar **‘JOGAR’**, o jogo irá iniciar.
+Ao pressionar **‘JOGAR’**, o jogo irá iniciar e você será levado para a [[Tela principal]]
