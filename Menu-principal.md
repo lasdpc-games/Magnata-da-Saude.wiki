@@ -1,5 +1,3 @@
-## Menu principal
-
 O menu inicial de jogo conta com 4 botões.
 
 ![Menu inicial](https://user-images.githubusercontent.com/39923113/191876180-be62b29d-02ca-458c-a789-20d1e80baa9a.png)
